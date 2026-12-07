@@ -1,16 +1,15 @@
 ## Hi there 👋
+## Featured Projects
 
-<!--
-**DataGonzalez/DataGonzalez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 1. SQL Project
+**Status: Coming Soon**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 2. Capstone Project
+**Status: Coming Soon**
+
+---
+
+### 3. Excel Project
+**Status: Coming Soon**
